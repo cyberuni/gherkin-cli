@@ -5,7 +5,7 @@ import { defineConfig } from 'astro/config'
 
 export default defineConfig({
 	site: 'https://cyberuni.github.io',
-	base: '/gherkin-cli/',
+	base: process.env.SITE_BASE ?? '/gherkin-cli/',
 	vite: {
 		plugins: [tailwindcss()],
 	},
